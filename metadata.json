@@ -1,0 +1,6 @@
+{
+  "name": "ZINALUX — Premium Mevalar va Mebellar",
+  "description": "Premium oshxona mebellari, yog'och zinapoyalar va MDF eshiklar. 15 yillik tajriba va sifat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
